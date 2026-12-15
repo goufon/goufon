@@ -25,7 +25,7 @@ reverse-engineering · security · web · python · typescript · c++ · sql · 
   </tr>
   <tr>
     <td><img src="https://cdn.simpleicons.org/python" height="18" align="center"/>&nbsp; <b>AI Agents &amp; MCP</b></td>
-    <td>Deterministic blockchain tools, zero-dependency MCP servers &amp; autonomous agent workflows</td>
+    <td>Deterministic TON analytics, Telegram Gifts index &amp; zero-dependency MCP server &mdash; <a href="https://github.com/goufon/mena-agent">mena-agent</a></td>
   </tr>
   <tr>
     <td><img src="https://cdn.simpleicons.org/burpsuite" height="18" align="center"/>&nbsp; <b>Security Tooling</b></td>
