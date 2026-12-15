@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=6AA9FF&center=true&vCenter=true&width=650&lines=Security+enthusiast;Offensive+%26+defensive+tooling;Python+for+infosec;Web+%26+reverse+engineering" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=6AA9FF&center=true&vCenter=true&width=680&lines=TON+%26+Web3+engineering;AI+agents+%26+deterministic+tooling;Smart-contract+%26+binary+reversing;Security+research+%26+tooling" alt="typing" />
 
 </div>
 
@@ -9,31 +9,31 @@
 ### whoami
 
 ```text
-Hi, I'm a security student.
-I break web apps, take binaries apart, and build the tools I'm missing in Python, C++ and TypeScript.
-Whatever I figure out ends up as a write-up.
+Builder & researcher working across TON/Web3, AI agents, and security.
+I reverse-engineer smart contracts and binaries, design deterministic on-chain
+analytics & MCP tooling, and ship practical tools in Python, TypeScript, and C++.
 
-$ whoami --skills
-security · offensive · defensive · web · reverse-engineering · linux
-python · c++ · typescript · sql · computer-science · problem-solving · focus · curiosity
+$ whoami --focus
+ton · web3 · smart-contracts · ai-agents · mcp · on-chain-analytics
+reverse-engineering · security · web · python · typescript · c++ · sql · linux
 ```
 
 <table>
   <tr>
-    <td><img src="https://cdn.simpleicons.org/python" height="18" align="center"/>&nbsp; <b>Tooling</b></td>
-    <td>Offensive &amp; defensive security tools &mdash; <a href="https://github.com/goufon/security-tools">security-tools</a></td>
+    <td><img src="https://cdn.simpleicons.org/ton" height="18" align="center"/>&nbsp; <b>TON &amp; Web3</b></td>
+    <td>On-chain analytics, TVM BoC contract decoding &amp; trading tooling &mdash; <a href="https://github.com/goufon/ton-sniper-shell">ton-sniper-shell</a></td>
   </tr>
   <tr>
-    <td><img src="https://cdn.simpleicons.org/markdown" height="18" align="center"/>&nbsp; <b>Write-ups</b></td>
-    <td>Solved labs &amp; challenges &mdash; <a href="https://github.com/goufon/security-writeups">security-writeups</a></td>
+    <td><img src="https://cdn.simpleicons.org/python" height="18" align="center"/>&nbsp; <b>AI Agents &amp; MCP</b></td>
+    <td>Deterministic blockchain tools, zero-dependency MCP servers &amp; autonomous agent workflows</td>
   </tr>
   <tr>
-    <td><img src="https://cdn.simpleicons.org/owasp" height="18" align="center"/>&nbsp; <b>Learning</b></td>
-    <td>Web exploitation &mdash; PortSwigger, OWASP Juice Shop</td>
+    <td><img src="https://cdn.simpleicons.org/burpsuite" height="18" align="center"/>&nbsp; <b>Security Tooling</b></td>
+    <td>Offensive &amp; defensive security utilities &mdash; <a href="https://github.com/goufon/security-tools">security-tools</a></td>
   </tr>
   <tr>
-    <td><img src="https://cdn.simpleicons.org/hackthebox" height="18" align="center"/>&nbsp; <b>Practice</b></td>
-    <td>Reverse engineering (crackmes.one) &middot; XSS &middot; CSRF &middot; SSRF &middot; network recon</td>
+    <td><img src="https://cdn.simpleicons.org/markdown" height="18" align="center"/>&nbsp; <b>Research &amp; Write-ups</b></td>
+    <td>Reverse engineering (contracts &amp; binaries), web security &amp; notes &mdash; <a href="https://github.com/goufon/security-writeups">security-writeups</a></td>
   </tr>
 </table>
 
@@ -43,15 +43,17 @@ python · c++ · typescript · sql · computer-science · problem-solving · foc
 
 <div align="center">
 
-<img src="https://cdn.simpleicons.org/python" height="46" alt="Python"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/cplusplus" height="46" alt="C++"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/gnubash" height="46" alt="Bash"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/linux" height="46" alt="Linux"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/kalilinux" height="46" alt="Kali Linux"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/docker" height="46" alt="Docker"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/git" height="46" alt="Git"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/wireshark" height="46" alt="Wireshark"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/burpsuite" height="46" alt="Burp Suite"/>
+<img src="https://cdn.simpleicons.org/python" height="44" alt="Python"/>&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/typescript" height="44" alt="TypeScript"/>&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/cplusplus" height="44" alt="C++"/>&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/sqlite" height="44" alt="SQLite"/>&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/ton" height="44" alt="TON"/>&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/gnubash" height="44" alt="Bash"/>&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/linux" height="44" alt="Linux"/>&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/docker" height="44" alt="Docker"/>&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/git" height="44" alt="Git"/>&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/wireshark" height="44" alt="Wireshark"/>&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/burpsuite" height="44" alt="Burp Suite"/>
 
 </div>
 
